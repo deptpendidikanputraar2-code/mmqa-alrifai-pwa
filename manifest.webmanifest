@@ -1,0 +1,26 @@
+{
+  "name": "MMQA Al-Rifai — Madrasah Murottil Al-Qur'an Al-Rifai",
+  "short_name": "MMQA Al-Rifai",
+  "description": "Sistem Manajemen Terpadu Madrasah Murottil Al-Qur'an Al-Rifai: Absensi, Jadwal, Juknis, Materi, Ujian, Keuangan, Surat, Inventaris, Data Induk, Personalia & Grup Chat.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#022C22",
+  "theme_color": "#064E3B",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
